@@ -12,5 +12,4 @@ redguy:talkside:oh uh you can't do that.
 redguy:normtalkside:but you can so by forcefully killing this process!
 redguy:talkside:even though you would've know that if you read the documents before.
 ny:suprise:wow the dev(s) are really lazy
-redguy:norm:anyways putting that aside, you should definetly try the G out!
-redguy:norm:it's literally my ONLY mechanic!
+redguy:norm:anyways putting that aside, you should definetly try the G out since that is literally my ONLY mechanic!!

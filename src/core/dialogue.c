@@ -4,6 +4,19 @@
 #include <stdlib.h>
 #include <string.h>
 #include "../game.h"
+
+void insertnewline(unsigned char seg,char *str){
+  int q=0;
+  while (str[q]!='\0') {
+    if (q%seg==0&&q!=0) {
+      int p=q+1; //find p where str[p]=NULL
+      while (str[p]!='\0') p++;
+      for (int t=p;t>=q;t--) str[t+1]=str[t];
+      str[q]='\n';
+    }
+    q++;
+  }
+}
 DialogueSystem LoadDialogue(const char *filename,game *g, const char *levelfolder){
   DialogueSystem ds={.lines =NULL,
     .count=0, .lettercount=0,
@@ -89,7 +102,7 @@ void ParseDialogueLine(game *g,const char *levelfolder){
   } else{
     strcpy(g->curactblock->ds.currentName,name);
     char *emotion=strtok(NULL,":");
-    char *text=strtok(NULL,":");
+    char *text=strtok(NULL,":"); insertnewline(74,text);
     char snbuf[256];
     if (/*!IsSoundValid(g->curactblock->ds.talking)*/true) {
       snprintf(snbuf,sizeof(snbuf),"assets/sound/talking/%s.wav",g->curactblock->ds.currentName);
