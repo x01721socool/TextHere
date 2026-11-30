@@ -1,4 +1,5 @@
 # TextHere (initial game project name)
+![game logo](misc/logo.png)
 
 Raylib-based game. initially planning to be something like Hotline Miami and there is npc but no shooting or basic
 mechanic yet so it's still far from finished
